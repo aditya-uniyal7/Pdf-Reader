@@ -179,6 +179,6 @@ MIT License — feel free to use, modify, and distribute.
 
 ## 🤝 Connect
 
-Made with ❤️ by **[Your Name](https://linkedin.com/in/your-profile)**
+Made with ❤️ 
 
 ⭐ Star this repo if you found it helpful!
