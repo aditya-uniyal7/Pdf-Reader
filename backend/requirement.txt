@@ -1,0 +1,10 @@
+langchain_community
+langchain_text_splitters
+langchain_community
+langchain_ollama
+langchain_core
+streamlit
+pypdf
+pymupdf
+faiss-cpu
+langchain_openai
